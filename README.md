@@ -27,6 +27,8 @@ brew update
 brew upgrade nonconvex-tech/tap/acn
 ```
 
+如果之前已通过旧 tap 安装，请先运行 `brew update`，让 Homebrew 处理仓库重定向。
+
 ## 卸载
 
 ```bash
