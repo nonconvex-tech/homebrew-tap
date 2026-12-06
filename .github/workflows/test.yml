@@ -64,17 +64,17 @@ jobs:
         run: brew style Formula/acn.rb
 
       - name: Audit Formula
-        run: brew audit --strict --online FTShare-Lab/tap/acn
+        run: brew audit --strict --online nonconvex-tech/tap/acn
 
       - name: Install Formula
-        run: brew install FTShare-Lab/tap/acn
+        run: brew install nonconvex-tech/tap/acn
 
       - name: Test Formula
-        run: brew test FTShare-Lab/tap/acn
+        run: brew test nonconvex-tech/tap/acn
 
       - name: Verify installed files
         run: |
-          prefix="$(brew --prefix FTShare-Lab/tap/acn)"
+          prefix="$(brew --prefix nonconvex-tech/tap/acn)"
           "${prefix}/bin/acn" --version
           "${prefix}/bin/acn-router" --version
           "${prefix}/bin/acn-maintainer" --version

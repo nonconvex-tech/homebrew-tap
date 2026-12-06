@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-brew install FTShare-Lab/tap/acn
+brew install nonconvex-tech/tap/acn
 ```
 
 该 Formula 会安装以下命令：
@@ -24,7 +24,7 @@ brew install FTShare-Lab/tap/acn
 
 ```bash
 brew update
-brew upgrade FTShare-Lab/tap/acn
+brew upgrade nonconvex-tech/tap/acn
 ```
 
 ## 卸载
@@ -35,4 +35,4 @@ brew uninstall acn
 
 项目源码与 Release：
 
-<https://github.com/FTShare-Lab/agent-claim-network>
+<https://github.com/nonconvex-tech/agent-claim-network>
